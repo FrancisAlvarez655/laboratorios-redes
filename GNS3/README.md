@@ -10,3 +10,9 @@ Temas:
 - Enrutamiento OSPF.
 - Firewall pfSense.
 - Análisis de tráfico con Wireshark.
+
+Práctica 1: Configuración básica de una red LAN
+
+- Configuración de direcciones IPv4.
+- Pruebas de conectividad mediante ping.
+- Captura de paquetes con Wireshark.
